@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu blog tech</title>
+    <style>
+        /* Configurações globais de fonte e margem */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            color: #333333;
+        }
+
+        /* Estilização do cabeçalho azul com borda vermelha */
+        header {
+            background-color: #123456; /* Azul escuro do fundo */
+            color: #ffffff;            /* Texto branco */
+            text-align: center;         /* Centraliza o texto */
+            padding: 30px 20px;        /* Espaçamento interno */
+            border: 4px solid #cc0000; /* Borda vermelha grossa */
+            margin-bottom: 40px;       /* Afasta o cabeçalho do post */
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            margin: 0;
+            font-weight: 300;
+        }
+
+        /* Estilização da área do post */
+        article {
+            max-width: 800px;
+            margin: 0 auto;            /* Centraliza o bloco do post na tela */
+            line-height: 1.6;          /* Melhora o espaçamento entre as linhas */
+        }
+
+        article h2 {
+            color: #123456;            /* Título do post na mesma cor do tema */
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .autor {
+            color: #666666;            /* Cor cinza para o nome do autor */
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .conteudo {
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho do Blog -->
+    <header>
+        <h1>Meu blog tech</h1>
+        <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+    </header>
+
+
+    <main>
+        <article>
+            <h2>Meu primeiro post</h2>
+            <p class="autor">Por: vitor veiga </p>
+            <p class="conteudo">
+                Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de 
+                programação e curiosidades da área de tecnologia e do alura juntos iremos aprender...
+            </p>
+        </article>
+    </main>
+
+</body>
+</html>
